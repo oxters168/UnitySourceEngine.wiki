@@ -1,0 +1,33 @@
+# Overview
+
+This project has only been tested with files from Counter Strike: Global Offensive.
+
+### Supported Types
+* BSP
+* VPK
+* MDL
+* VVD
+* VTX
+* VTF
+* VMT
+
+
+## Basic Usage
+
+Loading a map
+```
+BSPMap.vpkLoc = @"C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo";
+BSPMap map = new BSPMap(@"C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\maps\ar_shoots.bsp");
+map.ParseFile();
+map.MakeGameObject();
+```
+
+Extra Options
+```
+BSPMap.excludeMapFaces = true;
+BSPMap.excludeModels = true;
+BSPMap.excludeTextures = true;
+SourceModel.excludeTextures = true;
+SourceTexture.averageTextures = true;
+SourceTexture.maxTextureSize = 256;
+```
