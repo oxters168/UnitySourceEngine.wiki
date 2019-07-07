@@ -24,6 +24,7 @@ map.MakeGameObject();
 
 Extra Options
 ```
+BSPMap.combineMeshesWithSameTextures = true;
 BSPMap.excludeMapFaces = true;
 BSPMap.excludeModels = true;
 BSPMap.excludeTextures = true;
