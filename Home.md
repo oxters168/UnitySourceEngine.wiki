@@ -8,8 +8,8 @@ This project has only been tested with files from Counter Strike: Global Offensi
 * MDL
 * VVD
 * VTX
-* VTF
 * VMT
+* VTF
 
 
 ## Basic Usage
@@ -27,8 +27,6 @@ map.MakeGameObject();
 BSPMap.combineMeshesWithSameTextures = true;
 BSPMap.excludeMapFaces = true;
 BSPMap.excludeModels = true;
-BSPMap.excludeTextures = true;
-SourceModel.excludeTextures = true;
 SourceTexture.averageTextures = true;
 SourceTexture.maxTextureSize = 256;
 ```
